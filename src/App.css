@@ -1,6 +1,6 @@
 body {
   font-family: "Segoe UI", sans-serif;
-  background-color: #6c83df;
+  background-color: #505b85;
   display: flex;
   justify-content: center;
   align-items: flex-start;
@@ -8,7 +8,7 @@ body {
 }
 
 .app-container {
-  background: #4565e3;
+  background: #45c3c3;
   padding: 30px;
   border-radius: 18px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
@@ -75,6 +75,6 @@ h1 {
 }
 
 .no-tasks {
-  color: #777;
+  color: #fbf7f7;
   font-style: italic;
 }
